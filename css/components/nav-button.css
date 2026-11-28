@@ -16,6 +16,8 @@
     box-shadow: 3px 3px 0px #000000;
     transition: all 0.2s ease;
     cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .nav-btn:hover {
