@@ -1,0 +1,83 @@
+/* ==========================================================================
+   1. VARIABEL & PENGATURAN GLOBAL
+   ========================================================================== */
+:root {
+    --bg-color: #f4f0ea;
+    --surface: #fffaf0;
+    --footer-bg: #fffaf0;
+    --border-color: #1a1a1a;
+    --text-color: #1a1a1a;
+    --text-muted: #555555;
+    --primary-color: #e0653c;
+    --secondary-color: #9fd3c7;
+    --accent-color: #f2d675;
+    --accent-butter: #f2d675;
+    --accent-sage: #9fd3c7;
+    --accent-rose: #e8a6c8;
+    --accent-lime: #c9dc8a;
+    --border-width: 3px;
+    --shadow-offset: 6px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+html {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    overflow-x: hidden;
+    max-width: 100%;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 100px 0;
+    border-bottom: var(--border-width) solid var(--border-color);
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h1 span, h2 span {
+    color: var(--primary-color);
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+}
+
+/* Aksesibilitas: fokus keyboard yang jelas */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+/* Aksesibilitas: hormati preferensi kurangi gerak */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

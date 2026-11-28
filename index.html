@@ -15,6 +15,18 @@
 </head>
 
 <body>
+    <script>
+        // Pasang tema sebelum render pertama agar tidak berkedip putih.
+        (function () {
+            try {
+                var saved = localStorage.getItem('dark-mode');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (saved === 'enabled' || (saved === null && prefersDark)) {
+                    document.body.classList.add('dark-mode');
+                }
+            } catch (e) { }
+        })();
+    </script>
 
     <div id="loader">
         <h1 class="loader-text">WHO IS ZORAAA?!?</h1>
@@ -25,7 +37,7 @@
             <a href="#quote-landing" class="logo-text">ZORA</a>
         </div>
 
-        <button id="menu-toggle" class="menu-toggle flex-center">
+        <button id="menu-toggle" class="menu-toggle flex-center" aria-label="Toggle navigation menu">
             <i class="fa-solid fa-bars"></i>
         </button>
 
@@ -189,7 +201,7 @@
                 <div class="portfolio-grid-layout">
                     <div class="port-card clickable-card" data-category="design" data-project-id="summaai-launching"
                         data-aos="fade-up" data-aos-delay="0">
-                        <img src="image/summaaiLaunching.png" alt="Web Preview" class="port-img">
+                        <img src="image/summaaiLaunching.png" alt="Graphic design announcing the SummaAI launch" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag design-tag">Graphic Design</div>
                             <h3 data-i18n="port_7_title">SummaAI Launching</h3>
@@ -199,7 +211,7 @@
 
                     <div class="port-card clickable-card" data-category="design" data-project-id="design-sportfo"
                         data-aos="fade-up" data-aos-delay="100">
-                        <img src="image/sportFo.png" alt="Web Preview" class="port-img">
+                        <img src="image/sportFo.png" alt="SportFo sports arena booking app UI design" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag design-tag">Design UI/UX</div>
                             <h3 data-i18n="port_3_title">SportFo</h3>
@@ -209,7 +221,7 @@
 
                     <div class="port-card clickable-card" data-category="ai" data-project-id="summa-ai"
                         data-aos="fade-up" data-aos-delay="200">
-                        <img src="image/summaai.png" alt="Web Preview" class="port-img">
+                        <img src="image/summaai.png" alt="SummaAI document summarization website" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag web-tag">ML & DL</div>
                             <h3 data-i18n="port_6_title">SummaAI</h3>
@@ -219,7 +231,7 @@
 
                     <div class="port-card clickable-card" data-category="ai" data-project-id="ai-tool"
                         data-aos="fade-up" data-aos-delay="0">
-                        <img src="image/robloxweb.png" alt="Web Preview" class="port-img">
+                        <img src="image/robloxweb.png" alt="Roblox review sentiment analysis web app" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag web-tag">ML & DL</div>
                             <h3 data-i18n="port_1_title">Roblox Web Sentiment Analysis</h3>
@@ -229,7 +241,7 @@
 
                     <div class="port-card clickable-card" data-category="ai" data-project-id="cnn-medis"
                         data-aos="fade-up" data-aos-delay="100">
-                        <img src="image/cnnGinjal.png" alt="Web Preview" class="port-img">
+                        <img src="image/cnnGinjal.png" alt="Kidney disease CT scan classification with CNN" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag ai-tag">ML & DL</div>
                             <h3 data-i18n="port_2_title">Kidney Disease Classification (CNN)</h3>
@@ -239,7 +251,7 @@
 
                     <div class="port-card clickable-card" data-category="web" data-project-id="jdm-car"
                         data-aos="fade-up" data-aos-delay="200">
-                        <img src="image/jdm.png" alt="Web Preview" class="port-img">
+                        <img src="image/jdm.png" alt="JDM car buying and selling website" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag web-tag">Web & Mobile</div>
                             <h3 data-i18n="port_4_title">JDM Car Sell</h3>
@@ -249,7 +261,7 @@
 
                     <div class="port-card clickable-card" data-category="web" data-project-id="kalkulator-matrix"
                         data-aos="fade-up" data-aos-delay="0">
-                        <img src="image/matrixweb.png" alt="Web Preview" class="port-img">
+                        <img src="image/matrixweb.png" alt="Interactive matrix calculator web app" class="port-img" loading="lazy">
                         <div class="port-content">
                             <div class="port-tag ai-tag">Web & Mobile</div>
                             <h3 data-i18n="port_5_title">Web Matrix Calculator</h3>
@@ -268,11 +280,11 @@
                             data-i18n="cert_title_2">Achievements</span></h2>
                 </div>
                 <div class="cert-grid" data-aos="fade-up">
-                    <div class="cert-item bg-pastel-yellow"><img src="image/aiethic.png" alt="Certificate 1"></div>
-                    <div class="cert-item bg-pastel-blue"><img src="image/MSML.png" alt="Certificate 2"></div>
-                    <div class="cert-item bg-pastel-green"><img src="image/sertiML.png" alt="Certificate 3"></div>
-                    <div class="cert-item bg-pastel-pink"><img src="image/sertifDL.png" alt="Certificate 4"></div>
-                    <div class="cert-item bg-pastel-purple"><img src="image/softwareDev.png" alt="Certificate 5"></div>
+                    <div class="cert-item bg-pastel-yellow"><img src="image/aiethic.png" alt="AI ethics certificate" loading="lazy"></div>
+                    <div class="cert-item bg-pastel-blue"><img src="image/MSML.png" alt="Machine learning certificate" loading="lazy"></div>
+                    <div class="cert-item bg-pastel-green"><img src="image/sertiML.png" alt="Machine learning course certificate" loading="lazy"></div>
+                    <div class="cert-item bg-pastel-pink"><img src="image/sertifDL.png" alt="Deep learning certificate" loading="lazy"></div>
+                    <div class="cert-item bg-pastel-purple"><img src="image/softwareDev.png" alt="Software development certificate" loading="lazy"></div>
 
                     <div class="cert-item cert-more-box bg-pastel-gray" id="btn-cert-more">
                         <h2 data-i18n="cert_all">ALL</h2>
@@ -287,15 +299,15 @@
             <div class="modal-content sharp-modal">
                 <div class="modal-header bg-primary">
                     <h3 style="margin: 0; color: #000;" data-i18n="modal_cert_title">All Certificates</h3>
-                    <button id="cert-modal-close" class="sharp-close"><i class="fa-solid fa-xmark"></i></button>
+                    <button id="cert-modal-close" class="sharp-close" aria-label="Close certificate"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
                 </div>
                 <div class="modal-body cert-modal-scroll">
                     <div class="cert-grid-modal">
-                        <div class="cert-item"><img src="image/pijak.png" alt="Cert 1"></div>
-                        <div class="cert-item"><img src="image/sertifpython.png" alt="Cert 1"></div>
-                        <div class="cert-item"><img src="image/cloudGenAI.png" alt="Cert 2"></div>
-                        <div class="cert-item"><img src="image/javascript.png" alt="Cert 3"></div>
-                        <div class="cert-item"><img src="image/backendJS.png" alt="Cert 4"></div>
+                        <div class="cert-item"><img src="image/pijak.png" alt="Pijak course certificate" loading="lazy"></div>
+                        <div class="cert-item"><img src="image/sertifpython.png" alt="Python certificate" loading="lazy"></div>
+                        <div class="cert-item"><img src="image/cloudGenAI.png" alt="Cloud and generative AI certificate" loading="lazy"></div>
+                        <div class="cert-item"><img src="image/javascript.png" alt="JavaScript certificate" loading="lazy"></div>
+                        <div class="cert-item"><img src="image/backendJS.png" alt="Backend JavaScript certificate" loading="lazy"></div>
                     </div>
                 </div>
             </div>
@@ -351,11 +363,11 @@
     <footer class="main-footer">
         <div class="container footer-content">
             <div class="footer-socials">
-                <a href="https://www.instagram.com/17faizzz_?igsh=MTV4d3p1MmExY29rdg==" target="_blank"><i
-                        class="fa-brands fa-instagram"></i></a>
-                <a href="https://github.com/mfadilfaiz17" target="_blank"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/m-fadil-faiz-621081309/" target="_blank"><i
-                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/17faizzz_?igsh=MTV4d3p1MmExY29rdg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://github.com/mfadilfaiz17" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/m-fadil-faiz-621081309/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                        class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
             </div>
             <div class="footer-links">
                 <a href="#" data-i18n="footer_terms">Terms of Use</a>
@@ -374,7 +386,7 @@
             <div class="zora-header" id="zora-header" title="Hold and drag">
                 <h3><i class="fa-solid fa-grip-vertical" style="margin-right: 8px;"></i> <span
                         data-i18n="zora_header">Zora (AI Agent)</span></h3>
-                <button id="zora-close"><i class="fa-solid fa-xmark"></i></button>
+                <button id="zora-close" aria-label="Close chat"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
             </div>
 
             <div class="zora-body" id="zora-body">
@@ -395,20 +407,20 @@
 
             <div class="zora-footer">
                 <input type="text" id="zora-input" placeholder="Type a question..." data-i18n-placeholder="zora_ph">
-                <button id="zora-send"><i class="fa-solid fa-paper-plane"></i></button>
+                <button id="zora-send" aria-label="Send message"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
             </div>
         </div>
     </div>
 
     <div id="project-modal" class="modal-brutal hidden">
         <div class="modal-content">
-            <button id="modal-close-btn" class="modal-close">&times;</button>
+            <button id="modal-close-btn" class="modal-close" aria-label="Close project details">&times;</button>
             <h3 id="modal-title">Project Title</h3>
 
             <div class="modal-slider">
-                <button id="slider-prev" class="slider-btn">&lt;</button>
+                <button id="slider-prev" class="slider-btn" aria-label="Previous image">&lt;</button>
                 <img id="modal-image" src="" alt="Detail Project">
-                <button id="slider-next" class="slider-btn">&gt;</button>
+                <button id="slider-next" class="slider-btn" aria-label="Next image">&gt;</button>
             </div>
             <div id="modal-slider-counter" class="slider-counter">1 / 1</div>
 
@@ -421,7 +433,19 @@
     </div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="js/script.js"></script>
+    <!-- Data -->
+    <script src="js/data/translations.js"></script>
+    <script src="js/data/projects.js"></script>
+    <!-- Modul fitur (language.js harus sebelum modul yang membaca currentLang) -->
+    <script src="js/modules/language.js"></script>
+    <script src="js/modules/ui-basics.js"></script>
+    <script src="js/modules/contact-form.js"></script>
+    <script src="js/modules/zora-chatbot.js"></script>
+    <script src="js/modules/portfolio.js"></script>
+    <script src="js/modules/certificates.js"></script>
+    <script src="js/modules/theme.js"></script>
+    <!-- Entry point -->
+    <script src="js/main.js"></script>
 
     <button id="theme-toggle" aria-label="Toggle Dark Mode">
         <i class="fa-solid fa-moon"></i>

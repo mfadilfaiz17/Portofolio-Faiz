@@ -31,12 +31,13 @@ The project is structured using vanilla web technologies without any heavy frame
 
 ```text
 📦 Portofolio Faiz
- ┣ 📂 css           # Contains style.css (Neo-Brutalism styles, media queries, animations)
- ┣ 📂 cv-ats        # Contains the downloadable ATS-friendly CV (.pdf / .docx)
+ ┣ 📂 css           # style.css (only @import) + modular folders: base, layout, components, sections
+ ┣ 📂 cv-ats        # Contains the downloadable ATS-friendly CV (.pdf)
  ┣ 📂 image         # Contains all assets, project screenshots, and certificates
- ┣ 📂 js            # Contains script.js (Multi-language logic, Chatbot functionality, Modals)
+ ┣ 📂 js            # main.js (entry point) + data/ (translations, projects) + modules/ (features)
  ┣ 📜 .gitignore    # Git configuration file
  ┗ 📜 index.html    # Main entry point of the application
+```
 
 ## 🚀 How to Run Locally
 

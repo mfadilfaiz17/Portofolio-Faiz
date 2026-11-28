@@ -1,0 +1,51 @@
+/* ==========================================================================
+   13. FOOTER UTUH
+   ========================================================================== */
+.main-footer {
+    padding: 40px 0;
+    border-top: var(--border-width) solid var(--border-color);
+    background: var(--footer-bg, #ffffff);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 25px;
+    font-size: 1.5rem;
+}
+
+.footer-socials a {
+    color: var(--text-color);
+    transition: color 0.2s ease;
+}
+
+.footer-socials a:hover {
+    color: var(--primary-color);
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    font-weight: 700;
+}
+
+.footer-links a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-links span {
+    color: #555555;
+    font-weight: 400;
+}

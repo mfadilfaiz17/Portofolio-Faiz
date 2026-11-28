@@ -1,0 +1,146 @@
+/* ==========================================================================
+   5. NEO-BRUTALISM ASYMMETRIC HERO TEXT (THICK & DENSER)
+   ========================================================================== */
+.quote-section {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.brutal-hero-container {
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    width: 100%;
+}
+
+.brutal-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+.brutal-title span {
+    text-decoration: none !important;
+}
+
+.brutal-title .line-top {
+    font-family: 'Archivo Black', sans-serif; 
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    color: #000000;
+    letter-spacing: -2px; 
+    line-height: 0.9;
+    text-transform: uppercase;
+    z-index: 1;
+    white-space: nowrap;
+    text-align: center; 
+}
+
+.brutal-title .line-middle-wrapper {
+    display: inline-block;
+    margin: -10px 0; 
+    position: relative;
+    transform: rotate(-3deg); 
+    transition: transform 0.3s ease;
+    z-index: 2;
+}
+
+.brutal-title .brutal-badge {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: clamp(2.5rem, 8vw, 7rem); 
+    color: #1a1a1a;
+    background-color: var(--accent-butter);
+    padding: 5px 30px; 
+    border: 5px solid #000000;
+    transform: skewX(-10deg); 
+    display: inline-block;
+    box-shadow: 8px 8px 0px #000000;
+    line-height: 1;
+    text-transform: uppercase;
+    max-width: 95vw;
+    white-space: nowrap; 
+}
+
+.brutal-title .line-bottom {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: clamp(3.5rem, 10vw, 8rem); 
+    color: var(--accent-sage);
+    -webkit-text-stroke: 4px #000000; 
+    text-shadow: 8px 8px 0px #000000; 
+    letter-spacing: -2px;
+    line-height: 0.9;
+    text-transform: uppercase;
+    position: relative;
+    margin-top: 15px;
+    z-index: 1;
+    animation: brutalPulse 3s infinite ease-in-out;
+}
+
+@keyframes brutalPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02) rotate(0.5deg); text-shadow: 10px 10px 0px #000000; }
+}
+
+.sub-quote {
+    font-family: 'Space Grotesk', sans-serif; 
+    font-size: clamp(1.2rem, 2.5vw, 2rem);
+    font-weight: 700;
+    color: #000000;
+    margin-top: 15px; 
+    letter-spacing: 0.5px;
+    opacity: 1;
+    text-align: center;
+    position: relative;
+    z-index: 3;
+}
+
+/* ==========================================================================
+   6. FLOATING ICONS (3D BOLD NEO-BRUTALISM EFFECT)
+   ========================================================================== */
+.floating-icons .f-icon {
+    position: absolute;
+    font-size: 4.5rem; 
+    opacity: 1; 
+    -webkit-text-stroke: 2px var(--border-color); 
+    text-shadow: 
+        1px 1px 0 var(--border-color),
+        2px 2px 0 var(--border-color),
+        3px 3px 0 var(--border-color),
+        4px 4px 0 var(--border-color),
+        5px 5px 0 var(--border-color),
+        6px 6px 0 var(--border-color),
+        7px 7px 0 var(--border-color),
+        8px 8px 0 var(--border-color);
+    animation: float3D 6s ease-in-out infinite;
+    z-index: 0;
+}
+
+.fi-1 { top: 22%; left: 10%; animation-delay: 0s; }
+.fi-2 { top: 68%; left: 14%; animation-delay: 1.5s; }
+.fi-3 { top: 18%; right: 10%; animation-delay: 3s; }
+.fi-4 { top: 62%; right: 15%; animation-delay: 4.5s; }
+
+@keyframes float3D {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+        text-shadow: 
+            1px 1px 0 var(--border-color), 2px 2px 0 var(--border-color), 
+            3px 3px 0 var(--border-color), 4px 4px 0 var(--border-color), 
+            5px 5px 0 var(--border-color), 6px 6px 0 var(--border-color), 
+            7px 7px 0 var(--border-color), 8px 8px 0 var(--border-color);
+    }
+    50% {
+        transform: translateY(-25px) rotate(15deg);
+        text-shadow: 
+            1px 1px 0 var(--border-color), 2px 2px 0 var(--border-color), 
+            3px 3px 0 var(--border-color), 4px 4px 0 var(--border-color), 
+            5px 5px 0 var(--border-color), 6px 6px 0 var(--border-color), 
+            7px 7px 0 var(--border-color), 8px 8px 0 var(--border-color),
+            9px 9px 0 var(--border-color), 10px 10px 0 var(--border-color),
+            12px 12px 0 var(--border-color);
+    }
+}
